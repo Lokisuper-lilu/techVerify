@@ -9,7 +9,7 @@
 
     <div class="viewer">
       <div v-if="mode === 'pdf'" class="pdf-wrap">
-        <VuePDF :pdf="pdf" />
+        <PdfVerify />
       </div>
 
       <div v-else class="docx-wrap">
@@ -23,6 +23,7 @@
 import { ref, onMounted } from 'vue'
 import { VuePDF, usePDF } from '@tato30/vue-pdf'
 import DocVerify from './views/DocVerify.vue'
+import PdfVerify from './views/PdfVerify.vue'
 
 const mode = ref<'pdf' | 'docx'>('pdf')
 
